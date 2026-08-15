@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>linkstash</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside>
+      <h1>linkstash</h1>
+      <nav id="tags"></nav>
+    </aside>
+
+    <main>
+      <div class="toolbar">
+        <input id="search" type="search" placeholder="Search bookmarks…">
+        <button id="show-add">+ Add</button>
+      </div>
+
+      <form id="add-form" hidden>
+        <input name="url" type="url" placeholder="https://…" required>
+        <input name="title" placeholder="Title (optional)">
+        <input name="tags" placeholder="tags, comma, separated">
+        <textarea name="notes" placeholder="Notes (optional)" rows="2"></textarea>
+        <div class="form-actions">
+          <button type="submit">Save</button>
+          <button type="button" id="cancel-add">Cancel</button>
+        </div>
+      </form>
+
+      <ul id="bookmarks"></ul>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
