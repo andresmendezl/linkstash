@@ -1,0 +1,19 @@
+{
+  "name": "linkstash",
+  "version": "0.4.1",
+  "description": "Self-hosted bookmark manager with tags and full-text search. Node + SQLite FTS5, no dependencies.",
+  "license": "MIT",
+  "author": "Andres Mendez",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node scripts/seed-demo.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/andresmendezl/linkstash.git"
+  }
+}
